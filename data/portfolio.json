@@ -1,0 +1,73 @@
+{
+  "lastUpdated": "2026-12-23",
+  "accent": "#2563eb",
+  "identity": {
+    "name": "Sravanthi Nandeti",
+    "initials": "SN",
+    "role": "AI Application Developer",
+    "valueProposition": "B.Tech Information Technology student building a foundation in C, Java, Python and AI, and seeking an entry-level opportunity to apply and grow these skills.",
+    "openToOpportunities": true,
+    "location": "",
+    "photo": "assets/photo.jpg"
+  },
+  "contact": {
+    "email": "sravanthinandeti5@gmail.com",
+    "github": "https://github.com/sravanthinandeti5-rgb",
+    "linkedin": "https://www.linkedin.com/in/sravanthi-nandeti-2aa6433b9",
+    "resume": "assets/resume.pdf",
+    "other": [],
+    "formspreeEndpoint": ""
+  },
+  "highlights": ["C · Java · Python", "AI basics", "Hackathon project", "NPTEL · Infosys Springboard"],
+  "about": {
+    "paragraphs": [
+      "I am a B.Tech Information Technology student at Dhanekula Institute of Engineering and Technology (2023–2027).",
+      "I have a strong interest in software development, Artificial Intelligence and web technologies, with foundational knowledge of C, Java and Python.",
+      "I am looking for an entry-level opportunity where I can apply my technical skills, learn new technologies and contribute to an organisation."
+    ],
+    "problemSolving": "",
+    "interests": ["Software development", "Artificial Intelligence", "Web technologies"],
+    "aspiration": ""
+  },
+  "skills": [
+    { "category": "Programming", "items": ["C", "Java", "Python"] },
+    { "category": "Artificial Intelligence", "items": ["AI basics"] },
+    { "category": "Tools", "items": ["MS Word"] },
+    { "category": "Soft skills", "items": ["Communication", "Teamwork and collaboration", "Problem solving", "Quick learning", "Time management", "Adaptability", "Presentation skills"] }
+  ],
+  "projects": [
+    {
+      "title": "Digital Tracker for Tourists",
+      "domain": "Blockchain",
+      "problem": "Tourists need a way to track and manage relevant travel information.",
+      "solution": "A digital solution, built by a team for a hackathon, that helps tourists track and manage travel information. We explored Blockchain to improve the security and reliability of that information.",
+      "features": [],
+      "stack": ["Blockchain (explored)"],
+      "evaluation": "",
+      "screenshot": "",
+      "liveDemo": "",
+      "github": "",
+      "caseStudy": "",
+      "contribution": "Worked as part of a team during a hackathon to develop and present the project.",
+      "limitations": ""
+    }
+  ],
+  "capstone": { "name": "", "targetUsers": "", "problem": "", "architecture": [], "deployment": "", "evaluation": "", "liveUrl": "", "github": "", "video": "", "contribution": "", "limitations": "" },
+  "training": [
+    { "title": "Calibo AI Academy: Six-Month AI Program", "date": "", "description": "Training program." }
+  ],
+  "education": [
+    { "degree": "B.Tech, Information Technology", "institution": "Dhanekula Institute of Engineering and Technology (DIET), JNTU", "year": "2023–2027", "score": "CGPA 7.8" },
+    { "degree": "Intermediate (MPC)", "institution": "Sri Srinivasa Junior College, Vuyyuru", "year": "2021–2023", "score": "65%" },
+    { "degree": "SSC", "institution": "Government High School, Machilipatnam", "year": "2020–2021", "score": "80%" }
+  ],
+  "certifications": [
+    { "name": "Software Management", "issuer": "NPTEL", "year": "", "link": "" },
+    { "name": "Human-Computer Interaction", "issuer": "NPTEL", "year": "", "link": "" },
+    { "name": "Blockchain", "issuer": "NPTEL", "year": "", "link": "" },
+    { "name": "Front-End Development Foundation", "issuer": "Infosys Springboard", "year": "", "link": "" },
+    { "name": "Python Foundation", "issuer": "Infosys Springboard", "year": "", "link": "" }
+  ],
+  "achievements": [],
+  "blog": []
+}
